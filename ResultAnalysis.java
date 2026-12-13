@@ -98,13 +98,12 @@ public class ResultAnalysis {
                 continue;
             }
 
-            // Array to store the 5 marks
+            
             int[] marks = new int[5];
             for (int i = 0; i < 5; i++) {
                 marks[i] = readMark(subjects[i]);
             }
 
-            // Use the methods
             int total = getTotal(marks);
             double average = getAverage(total, marks.length);
             boolean pass = isPass(marks);
@@ -112,7 +111,6 @@ public class ResultAnalysis {
             int high = getHighestIndex(marks);
             int low = getLowestIndex(marks);
 
-            // Print result
             System.out.println("\n------- RESULT -------");
             System.out.println("Student  : " + name);
             System.out.println("Total    : " + total + " / 500");
